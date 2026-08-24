@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — Jai Hind Digital Nexus",
+  "description": "The official digital platform for NEXUS, a student-led initiative of the Bachelor of Digital Strategy (BDS) at Jai Hind College, Mumbai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

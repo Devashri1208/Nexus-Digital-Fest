@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Syne', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-nexus-dark: #050505;
+  --color-nexus-surface: #0a0a0a;
+  --color-nexus-card: #0f0f0f;
+  --color-nexus-border: rgba(255, 255, 255, 0.1);
+  --color-nexus-cyan: #00FFFF;
+  --color-nexus-blue: #0066FF;
+  --color-nexus-red: #FF0000;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #050505;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Elegant Dark Digital Grid */
+.digital-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.bg-digital-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.bg-digital-dots {
+  background-size: 24px 24px;
+  background-image: radial-gradient(rgba(0, 255, 255, 0.08) 1px, transparent 1px);
+}
+
+/* Elegant Dark Scanline */
+.scanline {
+  background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.3) 51%);
+  background-size: 100% 4px;
+  pointer-events: none;
+}
+
+/* RGB Text Shader */
+.rgb-text {
+  text-shadow: -2px 0px 0px #FF0000, 2px 0px 0px #00FFFF;
+}
+
+/* Glowing Telemetry Node */
+.node {
+  width: 6px;
+  height: 6px;
+  background: #00FFFF;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #00FFFF;
+}
+
+/* Vertical Telemetry Label */
+.vertical-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Module Card with Micro-Interactions */
+.module-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(10, 10, 10, 0.6);
+  transition: all 0.3s ease;
+}
+
+.module-card:hover {
+  border-color: #00FFFF;
+  background: rgba(0, 255, 255, 0.05);
+}
+
+/* Glassmorphism Cyber Card */
+.cyber-card {
+  background: rgba(10, 10, 10, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 24px -1px rgba(0, 0, 0, 0.6);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cyber-card:hover {
+  border-color: rgba(0, 255, 255, 0.4);
+  box-shadow: 0 8px 32px -2px rgba(0, 255, 255, 0.15), 0 0 0 1px rgba(0, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00FFFF;
+}
+
+
